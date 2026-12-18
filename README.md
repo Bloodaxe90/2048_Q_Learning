@@ -1,5 +1,7 @@
 <h1 align="center">2048 with Q-Learning</h1>
 
+> **Hand-coded:** I built this project without any AI-generated code.
+
 <h2>Description:</h2>
 <p>
 After implementing the Expectimax algorithm on 2048 (https://github.com/Bloodaxe90/Connect4_Minimax), I decided to try applying the Q-Learning algorithm to 2048 using a tabular approach.
